@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.2.2](https://github.com/soerenschneider/aether/compare/v1.2.1...v1.2.2) (2026-12-05)
+
+
+### Bug Fixes
+
+* **deps:** bump golang from 1.26.10 to 1.27.4 ([6430a7f](https://github.com/soerenschneider/aether/commit/6430a7f91cb52ade87d92a728310e8a15fb03f64))
+* **deps:** bump golang from 1.26.10 to 1.27.4 ([09bd3c5](https://github.com/soerenschneider/aether/commit/09bd3c5d6580ddea51400bdfac5ccae21f3477a7))
+
 ## [1.2.1](https://github.com/soerenschneider/aether/compare/v1.2.0...v1.2.1) (2026-10-29)
 
 
