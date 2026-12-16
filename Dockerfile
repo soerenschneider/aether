@@ -29,7 +29,7 @@ COPY ./ ./
 ENV CGO_ENABLED=0
 RUN make build
 
-FROM alpine:3.25.0 AS final
+FROM alpine:3.25.1 AS final
 
 LABEL maintainer="soerenschneider"
 
