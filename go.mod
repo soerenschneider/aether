@@ -16,7 +16,7 @@ require (
 	github.com/prometheus/alertmanager v0.34.2
 	github.com/prometheus/client_golang v1.25.0
 	github.com/rs/zerolog v1.35.1
-	github.com/sj14/astral v0.2.3
+	github.com/sj14/astral v0.3.0
 	github.com/soerenschneider/go-taskwarrior v0.0.0-20250208074001-b926fd3a88e7
 	github.com/sourcegraph/conc v0.3.0
 	github.com/tdewolff/minify/v2 v2.24.24
